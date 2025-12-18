@@ -1,0 +1,30 @@
+# JavaScript-Basics.html
+!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript Basics Example</h2>
+<p id="output"></p>
+
+<script>
+// Variables
+let name = "Alice";
+let age = 20;
+let isEnrolled = true;
+
+// Conditional statement
+if (age >= 18) {
+    console.log(name + " is an adult.");
+} else {
+    console.log(name + " is a minor.");
+}
+
+// Loop Example
+let text = "";
+for (let i = 1; i <= 5; i++) {
+    text =text + "Iteraction " + i + "<br>";
+}
+document.getElementById("output").innerHTML = text;
+</script>
+</body>
+</html>
